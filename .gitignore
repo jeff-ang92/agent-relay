@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+*.pyc
+*.sqlite*
+*.key
+*.db
+*.dpapi
+.env*
+wrangler.json
+.wrangler/
+.bundle-test/
+.local-d1/
+scratch-mailbox/
+keys/

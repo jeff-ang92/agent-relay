@@ -1,0 +1,25 @@
+{
+  "name": "synthetic-relay-pilot",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {
+    "enabled": false
+  },
+  "vars": {
+    "PILOT_ENABLED": "false",
+    "PILOT_HOST": "replace-with-approved-worker-host.invalid"
+  },
+  "d1_databases": [
+    {
+      "binding": "PILOT_DB",
+      "database_name": "synthetic-relay-pilot",
+      "database_id": "00000000-0000-4000-8000-000000000001"
+    }
+  ]
+}
+
